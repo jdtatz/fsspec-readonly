@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=80", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsspec-readonly"
+dynamic = ["version"]
+description = "A read-only filesystem-wrapper for fsspec"
+requires-python = ">=3.9"
+dependencies = [
+  "fsspec"
+]
+
+[tool.setuptools_scm]
+
+[project.entry-points."fsspec.specs"]
+ro = "fsspec_readonly:ReadOnlyFileSystem"
